@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS-Friendly Resume Builder</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <h1>ATS-Friendly Resume Builder</h1>
+    <div id="builder">
+        <h2>Enter Your Resume Details</h2>
+        <input type="text" id="name" placeholder="Full Name" required>
+        <textarea id="summary" placeholder="Professional Summary" required></textarea>
+        <textarea id="experience" placeholder="Work Experience (e.g., Job Title: Description)" required></textarea>
+        <textarea id="skills" placeholder="Skills (comma-separated)" required></textarea>
+        <textarea id="education" placeholder="Education" required></textarea>
+        
+        <h2>Job Description for ATS Scoring</h2>
+        <textarea id="jobDesc" placeholder="Paste the job description here" required></textarea>
+        
+        <button id="generateBtn">Generate Resume</button>
+        <button id="scoreBtn">Calculate ATS Score</button>
+    </div>
+    
+    <div id="resumePreview" style="display: none;">
+        <h2>Resume Preview</h2>
+        <div id="resumeContent"></div>
+        <button id="downloadBtn">Download as PDF</button>
+    </div>
+    
+    <div id="scoreResult" style="display: none;">
+        <h2>ATS Score: <span id="scoreValue"></span>/100</h2>
+        <p id="scoreFeedback"></p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
